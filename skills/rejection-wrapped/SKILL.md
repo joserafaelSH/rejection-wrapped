@@ -68,7 +68,7 @@ python3 "${CLAUDE_PLUGIN_ROOT}/skills/rejection-wrapped/scripts/build_wrapped.py
   records.json rejection-wrapped.html --title "Your 2026 Job Hunt, Wrapped" --name "<first name if known>"
 ```
 
-The script de-duplicates, links each reply to its application, computes every metric listed in `references/metrics.md`, and injects them into `assets/wrapped-template.html`. It prints a JSON summary; read it to write the chat reply. If the scan found no job emails at all, the script exits with "No usable records found.": do not publish anything; tell the user no application emails turned up for the period and offer a wider period or a company name to search for. If the path variable is unset, locate the script next to this SKILL.md.
+The script de-duplicates, links each reply to its application, computes every metric listed in `references/metrics.md`, and injects them into `assets/wrapped-template.md`. It prints a JSON summary; read it to write the chat reply. If the scan found no job emails at all, the script exits with "No usable records found.": do not publish anything; tell the user no application emails turned up for the period and offer a wider period or a company name to search for. If the path variable is unset, locate the script next to this SKILL.md.
 
 ### 6. Publish and report
 

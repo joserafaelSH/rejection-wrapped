@@ -82,7 +82,7 @@ The story shows company names, role titles, counts, dates and short paraphrased 
 - `skills/rejection-wrapped/references/classification.md` — how emails are classified and what is skipped
 - `skills/rejection-wrapped/references/metrics.md` — every metric, the data it needs, and when its slide appears
 - `skills/rejection-wrapped/scripts/build_wrapped.py` — stats and page builder
-- `skills/rejection-wrapped/assets/wrapped-template.html` — the story page (no external resources)
+- `skills/rejection-wrapped/assets/wrapped-template.md` — the story page source, HTML in a fenced block (no external resources)
 - `tests/` — fictional fixtures, expected numbers and the test runner
 
 ## License

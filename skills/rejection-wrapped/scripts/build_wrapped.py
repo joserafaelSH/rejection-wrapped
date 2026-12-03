@@ -14,11 +14,17 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-TEMPLATE = HERE.parent / "assets" / "wrapped-template.html"
+TEMPLATE = HERE.parent / "assets" / "wrapped-template.md"
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 GHOST_DAYS = 30
 LANG_NAMES = {"en": "English", "pt": "Portuguese", "es": "Spanish", "fr": "French", "de": "German", "it": "Italian"}
+
+
+def load_template():
+    """Return the page source held in the ```html block of the template file."""
+    text = TEMPLATE.read_text(encoding="utf-8")
+    return text.split("```html\n", 1)[1].rsplit("\n```", 1)[0] + "\n"
 
 
 def norm(s):
@@ -331,7 +337,7 @@ def main():
     stats["title"] = a.title or f"Your {today.year} Job Hunt, Wrapped"
     stats["name"] = a.name
     stats["year"] = today.year
-    html = TEMPLATE.read_text(encoding="utf-8")
+    html = load_template()
     payload = json.dumps(stats, ensure_ascii=False).replace("</", "<\\/")
     html = html.replace("/*__DATA__*/null", payload).replace("__TITLE__", stats["title"].replace("<", "&lt;"))
     Path(a.out).write_text(html, encoding="utf-8")

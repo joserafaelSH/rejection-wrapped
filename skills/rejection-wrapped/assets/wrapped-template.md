@@ -1,3 +1,8 @@
+# Story page template
+
+The HTML, CSS and JavaScript of the story page, kept in the fenced block below. `scripts/build_wrapped.py` reads this block, fills in the stats and writes the page.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -236,3 +241,4 @@ show(0);
 </script>
 </body>
 </html>
+```
