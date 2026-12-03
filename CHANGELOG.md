@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.1 — 2026-12-03
+
+Packaging fixes for plugin directory validation. The story page is unchanged.
+
+- The story page template is now a Markdown file with the HTML in a fenced block, which the build script reads.
+- Removed an unrecognized field from `.mcp.json`.
+- Re-compressed the preview image without changing its pixels.
+- Updated the GitHub Actions used by the tests.
+
 ## 1.0.0 — 2026-12-03
 
 First public release.

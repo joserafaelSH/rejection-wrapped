@@ -2,7 +2,7 @@
 name: rejection-wrapped
 description: "This skill should be used when the user asks for their \"rejection wrapped\", \"job search wrapped\", \"job hunt recap\", \"how many rejections did I get\", \"find my job rejections in Gmail\", \"count my job applications\", or wants a Wrapped-style year-in-review of job applications, rejections, denials and failed interviews found in their email.\n"
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Rejection Wrapped

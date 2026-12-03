@@ -1,7 +1,7 @@
 {
   "name": "rejection-wrapped",
   "displayName": "Rejection Wrapped",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reads your Gmail for job application replies, finds the rejections, interviews and offers, and turns your job hunt into a tap-through year-in-review story. Requires the Gmail connector.",
   "author": {
     "name": "José Rafael Silva Hermoso",
