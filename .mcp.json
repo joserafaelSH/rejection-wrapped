@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "Gmail": {
+      "type": "http",
+      "url": ""
+    }
+  },
+  "recommendedCategories": ["email"]
+}

@@ -1,0 +1,5 @@
+[
+ {"company": "Northwind", "role": "Backend Engineer", "event": "applied", "date": "2026-03-02T21:15", "thread_id": "t1", "platform": "Greenhouse", "language": "en"},
+ {"company": "Northwind", "role": "Backend Engineer", "event": "rejected", "stage": "application", "date": "2026-03-09T10:02", "thread_id": "t2", "phrase": "moving forward with other candidates", "platform": "Greenhouse", "language": "en", "automated": true, "feedback": false},
+ {"company": "Lumen Labs", "role": "Data Analyst", "event": "applied", "date": "2026-04-11", "thread_id": "t3"}
+]

@@ -1,0 +1,13 @@
+[
+ {"company": "Acme Robotics", "role": "Software Engineer", "event": "applied", "date": "2026-01-05T09:30", "thread_id": "e1", "platform": "Lever", "language": "en"},
+ {"company": "Acme Robotics", "role": "Software Engineer", "event": "interview", "date": "2026-01-12T14:00", "thread_id": "e2", "language": "en"},
+ {"company": "Acme Robotics", "role": "Software Engineer", "event": "rejected", "stage": "final_round", "date": "2026-02-01T18:20", "thread_id": "e3", "phrase": "you were a strong finalist", "platform": "Lever", "language": "en", "automated": false, "feedback": true},
+ {"company": "Blue Harbor", "role": "Platform Engineer", "event": "applied", "date": "2026-01-20T23:40", "thread_id": "e4", "platform": "Workday", "language": "en"},
+ {"company": "Blue Harbor", "role": "Platform Engineer", "event": "rejected", "stage": "application", "date": "2026-01-20T23:58", "thread_id": "e5", "phrase": "not moving forward at this time", "platform": "Workday", "language": "en", "automated": true, "feedback": false},
+ {"company": "Cedar Health", "role": "Backend Engineer", "event": "applied", "date": "2026-02-14T11:00", "thread_id": "e6", "platform": "Ashby", "language": "en"},
+ {"company": "Cedar Health", "role": "Backend Engineer", "event": "rejected", "stage": "application", "date": "2026-03-30T08:45", "thread_id": "e7", "phrase": "role has been filled", "platform": "Ashby", "language": "en", "automated": true, "feedback": false},
+ {"company": "Dune Analytics Co", "role": "Data Engineer", "event": "applied", "date": "2026-03-03T22:10", "thread_id": "e8", "platform": "LinkedIn Easy Apply", "language": "en"},
+ {"company": "Evergreen Bank", "role": "Software Engineer II", "event": "applied", "date": "2026-04-18T10:00", "thread_id": "e9", "platform": "Company site", "language": "en"},
+ {"company": "Evergreen Bank", "role": "Software Engineer II", "event": "interview", "date": "2026-04-25T15:00", "thread_id": "e10", "language": "en"},
+ {"company": "Evergreen Bank", "role": "Software Engineer II", "event": "offer", "date": "2026-05-20T16:30", "thread_id": "e11", "language": "en"}
+]

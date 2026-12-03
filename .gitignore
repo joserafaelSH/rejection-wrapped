@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+__pycache__/
+*.pyc
+# Personal output: never commit your own results
+records.json
+rejection-wrapped.html

@@ -1,0 +1,14 @@
+{
+  "name": "rejection-wrapped",
+  "description": "Rejection Wrapped: a year-in-review story of your job hunt, built from your Gmail.",
+  "owner": {
+    "name": "José Rafael Silva Hermoso"
+  },
+  "plugins": [
+    {
+      "name": "rejection-wrapped",
+      "source": "./",
+      "description": "Reads your Gmail for job application replies and turns your job hunt into a tap-through year-in-review story. Requires the Gmail connector."
+    }
+  ]
+}

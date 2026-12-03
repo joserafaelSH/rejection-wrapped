@@ -1,0 +1,83 @@
+{
+  "english_only": {
+    "applications": 5,
+    "companies": 5,
+    "rejections": 3,
+    "interviews": 2,
+    "offers": 1,
+    "ghosted": 1,
+    "still_waiting": 0,
+    "rejection_rate": 60,
+    "response_rate": 80,
+    "fastest_no": {
+      "company": "Blue Harbor",
+      "days": 0
+    },
+    "longest_wait": {
+      "company": "Cedar Health",
+      "days": 44,
+      "kind": "rejected"
+    },
+    "top_rejecter": null,
+    "median_days_to_no": 27,
+    "persona": {
+      "name": "The Closer",
+      "blurb": "You turned the hunt into an offer. Every no before it was a rehearsal."
+    }
+  },
+  "tiny": {
+    "applications": 2,
+    "companies": 2,
+    "rejections": 1,
+    "interviews": 0,
+    "offers": 0,
+    "ghosted": 1,
+    "still_waiting": 0,
+    "rejection_rate": 50,
+    "response_rate": 50,
+    "fastest_no": {
+      "company": "Northwind",
+      "days": 7
+    },
+    "longest_wait": {
+      "company": "Northwind",
+      "days": 7,
+      "kind": "rejected"
+    },
+    "top_rejecter": null,
+    "median_days_to_no": 7,
+    "persona": {
+      "name": "The Ghost Whisperer",
+      "blurb": "Half the internet went quiet on you. You kept applying anyway."
+    }
+  },
+  "typical": {
+    "applications": 30,
+    "companies": 28,
+    "rejections": 22,
+    "interviews": 10,
+    "offers": 1,
+    "ghosted": 7,
+    "still_waiting": 0,
+    "rejection_rate": 73,
+    "response_rate": 77,
+    "fastest_no": {
+      "company": "Lumen Retail",
+      "days": 0
+    },
+    "longest_wait": {
+      "company": "Vela Mobility",
+      "days": 40,
+      "kind": "rejected"
+    },
+    "top_rejecter": {
+      "company": "Bluebird Bank",
+      "count": 3
+    },
+    "median_days_to_no": 17,
+    "persona": {
+      "name": "The Closer",
+      "blurb": "You turned the hunt into an offer. Every no before it was a rehearsal."
+    }
+  }
+}
